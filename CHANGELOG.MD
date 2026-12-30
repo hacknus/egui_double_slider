@@ -6,7 +6,7 @@ All notable changes to the `egui double slider` crate will be documented in this
 
 ### Added:
 
-* ...
+* Update to egui 0.37
 
 # 4.0.0 - 19.8.2026
 
