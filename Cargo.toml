@@ -1,6 +1,6 @@
 [package]
 name = "egui_double_slider"
-version = "4.0.0"
+version = "4.1.0"
 edition = "2021"
 authors = ["Linus Leo Stöckli"]
 repository = "https://github.com/hacknus/egui_double_slider"
