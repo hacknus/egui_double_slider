@@ -13,8 +13,8 @@ homepage = "https://github.com/hacknus/egui_double_slider"
 license = "Apache-2.0"
 
 [dependencies]
-egui = "0.36"
+egui = "0.37"
 
 [dev-dependencies]
-eframe = "0.36"
-egui-theme-switch = "0.9"
+eframe = "0.37"
+egui-theme-switch = "0.10"
